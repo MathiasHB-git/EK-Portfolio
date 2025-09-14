@@ -1,0 +1,125 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Inter, sans-serif;
+    line-height: 1.6;
+    color: rgba(224, 240, 255, 1);
+    padding-top: 70px;
+    background: linear-gradient(rgba(0, 0, 0, 100%), rgba(34, 0, 255, 30%)), url("https://images.pexels.com/photos/956999/milky-way-starry-sky-night-sky-star-956999.jpeg?cs=srgb&dl=pexels-umkreisel-app-956999.jpg&fm=jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: rgba(0, 0, 0, 85%);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.name {
+    color: rgba(77, 166, 255, 1);
+    text-decoration: none;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.name:hover {
+    color: darkorange;
+    transition: 1s;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 64px;
+}
+
+.nav-links a {
+    color: rgba(224, 240, 255, 1);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: darkorange;
+    transition: 1s;
+
+}
+
+.cookie {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 900px;
+    height: auto;
+}
+
+.cookie img {
+    width: 590px;
+    height: auto;
+    border-radius: 40px;
+}
+
+.cookieOpskrift img {
+    width: 350px;
+    height: auto;
+    border-radius: 40px;
+}
+
+section {
+    padding: 4rem 2rem;
+    padding-top: 100px;
+    min-height: 50vh;
+    background-color: rgba(36, 53, 53, 0.5);
+    margin: 1rem auto;
+    border-radius: 10px;
+    max-width: 900px;
+}
+
+#education li {
+    line-height: 3;
+    font-size: 20px;
+}
+
+section h2 {
+    margin-bottom: 1rem;
+    color: rgba(77, 166, 255, 1);
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 50%);
+    color: rgba(224, 240, 255, 1);
+    text-align: left;
+    padding: 1rem;
+    margin: 0 auto;
+}
+
+footer a {
+    color: rgba(77, 166, 255, 1);
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+section a {
+    color: rgba(77, 166, 255, 1);
+    text-decoration: none;
+}
+
+section a:hover {
+    text-decoration: underline;
+    color: darkorange;
+    transition: 1s;
+}
